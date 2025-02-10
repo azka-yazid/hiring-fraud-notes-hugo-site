@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Remote Hiring Fraud Notes"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Some remote applicants use borrowed identities. This page covers photo checks as one small step."
